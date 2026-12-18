@@ -6,14 +6,18 @@
 
     <style>
         body {
-            background-color: #e8eddf;
+            background-color: #ecfeff;
             font-family: Arial, sans-serif;
             text-align: center;
             padding: 40px;
         }
 
         h1 {
-            color: #234b32;
+            color: #2b5e3e;
+            font-family: "Bank Gothic Medium", Arial, sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 5px black;
         }
 
         a {
@@ -25,6 +29,63 @@
             margin: 10px;
             border-radius: 8px;
         }
+        .supplies {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.supply {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    border: 2px solid #D6B64C;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.supply img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #D6B64C;
+}
+
+.supply a {
+    width: 180px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/*RESTART BUTTON CSS*/
+        .startover-link {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            color: #D6B64C;
+            text-decoration: none;
+            font-family: "Bank Gothic Medium", Arial, sans-serif;
+        }
+
+        .startover-link:hover {
+            color: white;
+        }
+/*HOME LINK CSS*/
+        .home-link {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: transparent;
+            color: black;
+            text-decoration: underline
+        }
+        .home-link:hover {
+            color: #7d0001;
+        }
     </style>
 </head>
 
@@ -33,12 +94,25 @@
     <h1>Choose Your Supplies</h1>
 
     <p>You can only take one item. What will you choose?</p>
+    
+    <div class="supplies">
+        <div class="supply">
+            <img src="water bottle.png" alt="Water bottle">
+            <a href="InterGm water.html">Water</a>
+        </div>
 
-    <a href="InterGm water.html">Water</a>
+        <div class="supply">
+            <img src="flashlight.jpg" alt="Flashlight">
+            <a href="InterGm flashlight.html">Flashlight</a>
+        </div>
+    
+        <div class="supply">
+            <img src="food pack.jpg" alt="Bag of Food">
+            <a href="InterGm food.html">Food</a>
+        </div>
 
-    <a href="InterGm flashlight.html">Flashlight</a>
-
-    <a href="InterGm food.html">Food</a>
+    <a href="index.html" class="home-link">Home</a>
+    <a href="InteractiveStory.html" class="startover-link">Back to the start</a>
 
 </body>
 </html>
