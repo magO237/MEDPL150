@@ -40,14 +40,17 @@
         }
         .home-button {
             display: inline-block;
-            background-color: #426b48;
+            background-color: #640C16;
             color: white;
             text-decoration: none;
-            padding: 12px 25px;
-            margin: 10px;
+            padding: 8px 19px; /* l x w of the border*/
+            margin: 8px;
             border: 2px solid #D6B64C;
-            border-radius: 8px;
+            border-radius: 10px; /* border "sharpness"; lrg num = rounder edge, smll num = sharper square edge */
             font-family: "Bank Gothic Medium", Arial, sans-serif;
+            position: absolute;
+            top: 15px; /*distance from top*/
+            left: 20px;
         }
 
         .home-button:hover {
@@ -64,6 +67,7 @@
             /*border: 2px solid #D6B64C; /* adds a gold border*
             border-radius: 5px; /* slightly rounds the corner */
         }
+        
     </style>
 </head>
 
@@ -87,5 +91,6 @@
      alt="Hunger Games image"
      class="bottom-picture">
 
+     <a href="index.html" class="home-button">Home</a>
 </body>
 </html>
