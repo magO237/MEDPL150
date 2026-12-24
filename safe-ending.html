@@ -6,14 +6,14 @@
 <title>You Survived!</title>
 <style>
 body {
-    background-color: #e8eddf;
+    background-color: #d6bb62;
     font-family: Arial, sans-serif;
     text-align: center;
-    padding: 50px;
-    color: #263b2b;
+    padding: 30px;
+    color: #640C16;/*#263b2b*/
 }
 h1 {
-    color: #234b32;
+    color: #7d0001;/*#234b32*/
     font-size: 40px;
 }
 a {
@@ -26,20 +26,56 @@ a {
     border-radius: 8px;
 }
 a:hover { background: #263b2b; }
+
+.bottom-picture {
+    display: block;
+    width: 600px; /*makes the image 300 pixels wide */
+    /*max-width: 90%;*/
+    height: auto;
+    margin: 20px auto 0; /* centers it and adds space above*/
+    /*border: 2px solid #D6B64C; /* adds a gold border*
+    border-radius: 5px; /* slightly rounds the corner */
+}
+
+/*HOME LINK CSS*/
+        .home-link {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: transparent;
+            color: black;
+            text-decoration: underline
+        }
+        .home-link:hover {
+            color: #7d0001;
+        }
 </style>
 </head>
 <body>
 
 <h1>You Survived!</h1>
 
+<h3>You are the last tribute standing</h3>
 <p>Congratulations! After a long journey through
-the forest, you finally find a safe place.</p>
+the forest, you finally find a safe place and hid 
+there until the end of your Games.</p>
 
+<h2>You are now the winner of the 74th Annual Hunger Games!</h2>
+
+<br>
 <h2>Adventure Complete</h2>
 
 <p>Your decisions helped you find your way to safety.</p>
 
-<a href="index.html">Play Again</a>
+
+<a href="InteractiveStory.html">Play Again</a>
+
+<br>
+<img src="CapitolSeal.tiff"
+     alt="Hunger Games Capitol Seal"
+     class="bottom-picture">
+
+<a href="index.html" class="home-link">Home</a>
 
 </body>
 </html>

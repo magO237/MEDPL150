@@ -30,6 +30,46 @@
         a:hover {
             background-color: #503b25;
         }
+        .bottom-picture {
+            display: block;
+            width: 800px; /*makes the image 300 pixels wide */
+            /*max-width: 90%;*/
+            height: auto;
+            margin: 10px auto 0; /* centers it and adds space above*/
+            /*border: 2px solid #D6B64C; /* adds a gold border*
+            border-radius: 5px; /* slightly rounds the corner */
+        }
+        /*.writing{
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 30px;
+            text-align: center;
+        }*/
+        /*RESTART BUTTON CSS*/
+        .startover-link {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            color: #D6B64C;
+            text-decoration: none;
+            font-family: "Bank Gothic Medium", Arial, sans-serif;
+        }
+
+        .startover-link:hover {
+            color: white;
+        }
+/*HOME LINK CSS*/
+        .home-link {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: transparent;
+            color: black;
+            text-decoration: underline
+        }
+        .home-link:hover {
+            color: #7d0001;
+        }
     </style>
 </head>
 
@@ -38,7 +78,8 @@
     <h1>The Abandoned Campsite</h1>
 
     <p>
-        You discover an abandoned campsite.
+        You pick up your pack and head off in a random direction.
+        You discover an abandoned cabin, house-like structure.
         There are signs that someone was here recently.
     </p>
 
@@ -48,5 +89,12 @@
 
     <a href="leave-camp.html">Leave the campsite</a>
 
+    <br>
+    <img src="District12cabinmakeup.jpg"
+     alt="Lake cabin image"
+     class="bottom-picture">
+
+    <a href="index.html" class="home-link">Home</a>
+    <a href="InteractiveStory.html" class="startover-link">Back to the start</a>
 </body>
 </html>

@@ -23,6 +23,42 @@ a {
     border-radius: 8px;
 }
 a:hover { background: #503b25; }
+
+.bottom-picture {
+    display: block;
+    width: 620px; /*makes the image 300 pixels wide */
+    /*max-width: 90%;*/
+    height: auto;
+    margin: 5px auto 0; /* centers it and adds space above*/
+    /*border: 2px solid #D6B64C; /* adds a gold border*/
+    border-radius: 8px; /* slightly rounds the corner */
+}
+
+/*RESTART BUTTON CSS*/
+        .startover-link {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            color: #D6B64C;
+            text-decoration: none;
+            font-family: "Bank Gothic Medium", Arial, sans-serif;
+        }
+
+        .startover-link:hover {
+            color: white;
+        }
+/*HOME LINK CSS*/
+        .home-link {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: transparent;
+            color: black;
+            text-decoration: underline
+        }
+        .home-link:hover {
+            color: #7d0001;
+        }
 </style>
 </head>
 <body>
@@ -30,12 +66,20 @@ a:hover { background: #503b25; }
 <h1>The Map</h1>
 
 <p>You unfold the map and notice two marked locations:
-an abandoned village and a watchtower.</p>
+a marked blindspot and the catacombs.</p>
+
+<br>
+<img src="opened map.jpg"
+alt="Lake cabin image"
+class="bottom-picture">
 
 <h2>Where will you go?</h2>
 
-<a href="safe-ending.html">Visit the village</a>
-<a href="mystery-ending.html">Find the watchtower</a>
+<a href="safe-ending.html">Visit the blindspot</a>
+<a href="mystery-ending.html">Find the catacombs</a>
+
+<a href="index.html" class="home-link">Home</a>
+<a href="InteractiveStory.html" class="startover-link">Back to the start</a>
 
 </body>
 </html>

@@ -17,7 +17,7 @@
             font-family: "Bank Gothic Medium", Arial, sans-serif;
             text-transform: uppercase;
             letter-spacing: 3px;
-            text-shadow: 2px 2px 5px black;
+            text-shadow: 2px 0px 3px black;
         }
 
         a {
@@ -31,29 +31,40 @@
         }
         .supplies {
             display: flex;
-            justify-content: center;
-            align-items: flex-start;
-            flex-wrap: wrap;
+            justify-content: center;/*Centers horizontally*/
+            align-items: flex-start;/*keeps image aligned at the top if text wraps*/
+            flex-wrap: wrap;/*lets card wrap nicely on smaller screens*/
             gap: 30px;
             margin-top: 40px;
         }
 
-/*.supply {
+.supply {
     width: 220px;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: center; /*centers the image and link horizontally*/
+    justify-content: center; /*centers thems vertically if you add a fixed height*/
+    gap: 12px; /*adds room between image and link*/
     padding: 15px;
-    border: 2px solid #D6B64C;
+    border: 1px solid #000;
     background-color: rgba(0, 0, 0, 0.4);
-}*/
+}
 
 .supply img {
     width: 220px;
     height: 200px;
     object-fit: cover;
+    object-position: center; /*Default: 50% horizontal, 50% vertical*/
     border: 1px solid #D6B64C;
-    box-shadow: 0 0 12px #D6B64C;
+    box-shadow: 0 0 12px #000;
+}
+
+/*Moves the visible area down*/
+.supply img.crop-lower{
+    object-position: 50% 80%;
+}
+.supply img.crop-left{
+    object-position: 5% 20%;
 }
 
 .supply a {
@@ -104,12 +115,12 @@
         </div>
 
         <div class="supply">
-            <img src="flashlight.jpg" alt="Flashlight">
+            <img class="crop-lower" src="flashlight.jpg" alt="Flashlight">
             <a href="InterGm flashlight.html">Flashlight</a>
         </div>
     
         <div class="supply">
-            <img src="food pack.jpg" alt="Bag of Food">
+            <img class="crop-left" src="food pack.jpg" alt="Bag of Food">
             <a href="InterGm food.html">Food</a>
         </div>
 

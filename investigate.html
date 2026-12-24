@@ -23,18 +23,61 @@ a {
     border-radius: 8px;
 }
 a:hover { background: #503b25; }
+.bottom-picture {
+    display: block;
+    width: 620px; /*makes the image 300 pixels wide */
+    /*max-width: 90%;*/
+    height: auto;
+    margin: 10px auto 0; /* centers it and adds space above*/
+    /*border: 2px solid #D6B64C; /* adds a gold border*/
+    border-radius: 8px; /* slightly rounds the corner */
+}
+
+/*RESTART BUTTON CSS*/
+        .startover-link {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            color: #D6B64C;
+            text-decoration: none;
+            font-family: "Bank Gothic Medium", Arial, sans-serif;
+        }
+
+        .startover-link:hover {
+            color: white;
+        }
+/*HOME LINK CSS*/
+        .home-link {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: transparent;
+            color: black;
+            text-decoration: underline
+        }
+        .home-link:hover {
+            color: #7d0001;
+        }
 </style>
 </head>
 <body>
 
 <h1>Investigate the Campsite</h1>
 
-<p>You discover a backpack and a folded map near the abandoned tent.</p>
+<p>You discover a backpack and a folded map near the abandoned cabin.</p>
 
 <h2>What will you investigate first?</h2>
 
 <a href="open-backpack.html">Look inside the backpack</a>
 <a href="read-map.html">Examine the map</a>
+
+<br>
+<img src="supplies outside district cabin.jpg"
+alt="Lake cabin image"
+class="bottom-picture">
+
+<a href="index.html" class="home-link">Home</a>
+<a href="InteractiveStory.html" class="startover-link">Back to the start</a>
 
 </body>
 </html>
