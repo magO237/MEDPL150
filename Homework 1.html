@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Homework 1</title>
     <style>
-        .full-screen-img{
-            width:100vw; /*sets image to 100% viewport width*/
+        /*.full-screen-img{
+            width:100vw; /*sets image to 100% viewport width*
             height: 100vh;
-            object-fit: cover;/*keeps img's natural proportions so it doesnt look strecthed or squished, and automatically crops any edges that don't match screen's shape*/
+            object-fit: cover;/*keeps img's natural proportions so it doesnt look strecthed or squished, and automatically crops any edges that don't match screen's shape*
             display: block;
-        }
+        }*/
         .home-link {
             position: absolute;
             top: 10px;
@@ -22,6 +22,18 @@
         .home-link:hover {
             color: white;
         }
+        .body{
+            background-color: rgb(211, 211, 211);
+        }
+        .picture {
+            display: block;
+            width: 700px; /*makes the image 300 pixels wide */
+            /*max-width: 90%;*/
+            height: auto;
+            margin: 30px auto 0; /* centers it and adds space above*/
+            /*border: 2px solid #D6B64C; /* adds a gold border*
+            border-radius: 5px; /* slightly rounds the corner */
+        }
     </style>
 </head>
 <body>
@@ -30,12 +42,13 @@
     </div>
 
 
-<img src="MEDPL150_1920px x 1080px.jpg" alt="Photo A: imgage cropped to 1920 px by 1080 px" class="full-screen-img" width="300">
+<img src="MEDPL150_1920px x 1080px.jpg" alt="Photo A: imgage cropped to 1920 px by 1080 px" class="picture" >
 <div style="text-align: center;">
     <p> 1920px X 1080px</p>
 </div>
 
-<img src="MEDPL150_5' x 7'.jpg" alt="Photo B: image cropped to 5in by 7in" class="full-screen-img" width="300">
+<br>
+<img src="MEDPL150_ 5' x 7'.jpg" alt="Photo B: image cropped to 5in by 7in" class="picture">
 <div style="text-align:center">
     <p> 5"x7"</p>
 </div>
